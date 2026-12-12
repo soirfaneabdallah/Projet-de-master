@@ -121,10 +121,10 @@ Projet-de-master/
 ├── image/
 │   └── Images utilisées dans le mémoire
 │
-├── projet de master.pdf
+├── memoire_master.pdf
 │   └── Version complète du mémoire
 │
-├── projet de master.tex
+├── memoire_master.tex
 │   └── Source LaTeX du mémoire
 │
 └── README.md
