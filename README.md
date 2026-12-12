@@ -135,7 +135,7 @@ Projet-de-master/
 
 Le mémoire complet est disponible au format PDF :
 
-[Consulter le mémoire de Master](./projet%20de%20master.pdf)
+[Consulter le mémoire de Master](./memoire_master.pdf)
 
 La source LaTeX est également disponible dans ce dépôt.
 
